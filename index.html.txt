@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Acopio de Cacao</title>
+  <style>
+    /* ===== PALETA CACAO NATURAL ===== */
+    :root {
+      --marron-cacao: #4E342E;
+      --marron-claro: #795548;
+      --beige-cacao: #A1887F;
+      --verde-hoja: #8BC34A;
+      --verde-claro: #DCEDC8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background-color: var(--verde-claro);
+    }
+
+    /* ===== SIDEBAR ===== */
+    .sidebar {
+      width: 250px;
+      background-color: var(--marron-cacao);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: var(--verde-hoja);
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      color: #fff;
+      padding: 10px 15px;
+      margin: 5px 0;
+      border-radius: 8px;
+      display: block;
+      transition: background 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: var(--marron-claro);
+    }
+
+    /* ===== CONTENIDO PRINCIPAL ===== */
+    .main {
+      flex: 1;
+      padding: 30px;
+      background-color: #fff;
+      border-top-left-radius: 20px;
+      border-bottom-left-radius: 20px;
+    }
+
+    .main header {
+      font-size: 1.5rem;
+      color: var(--marron-cacao);
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background-color: var(--verde-claro);
+      border-left: 5px solid var(--verde-hoja);
+      padding: 15px 20px;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .btn {
+      background-color: var(--verde-hoja);
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #689F38;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>🌱 Cacao</h2>
+    <a href="#">Dashboard</a>
+    <a href="#">Productores</a>
+    <a href="#">Lotes</a>
+    <a href="#">Acopio</a>
+    <a href="#">Reportes</a>
+    <a href="#">Configuración</a>
+  </div>
+
+  <div class="main">
+    <header>Bienvenido al Sistema de Acopio de Cacao</header>
+
+    <div class="card">
+      <p>📦 Registro de nuevos lotes de cacao disponibles.</p>
+      <button class="btn">Registrar Lote</button>
+    </div>
+
+    <div class="card">
+      <p>👩‍🌾 Gestión de productores y cooperativas.</p>
+      <button class="btn">Ver Productores</button>
+    </div>
+  </div>
+</body>
+</html>
